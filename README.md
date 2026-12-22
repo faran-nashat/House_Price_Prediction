@@ -65,6 +65,5 @@ Internship
 
 Organization: Codomax Digital
 Project: Week 4 – House Price Prediction
-https://housepricepredictionapplication.streamlit.app/
 ## Live Demo
 [Click here to try the House Price Prediction App](https://housepricepredictionapplication.streamlit.app/)
